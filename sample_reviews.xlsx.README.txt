@@ -1,0 +1,2 @@
+Create an Excel workbook with columns Review ID, Business Name, Business Category, Review Text.
+Example row: R101 | The Green Fork | Restaurant | Staff were friendly, service was quick, but the waiting area was dirty and prices were expensive.
